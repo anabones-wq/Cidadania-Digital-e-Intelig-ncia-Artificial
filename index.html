@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cidadania Digital e IA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+    <h1>Cidadania Digital e Inteligência Artificial</h1>
+    <p>Aprenda a identificar deepfakes e combater a desinformação</p>
+
+    <button id="darkModeBtn">🌙 Modo Escuro</button>
+  </header>
+
+  <main>
+
+    <section class="card">
+      <h2>O que são Deepfakes?</h2>
+      <p>
+        Deepfakes são vídeos, áudios ou imagens criados ou alterados por inteligência artificial
+        para simular pessoas reais.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Como identificar?</h2>
+      <ul>
+        <li>Movimentos faciais estranhos</li>
+        <li>Áudio desalinhado com a boca</li>
+        <li>Fontes duvidosas</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Quiz Anti-Desinformação</h2>
+
+      <p>Uma notícia sem fonte confiável deve ser compartilhada?</p>
+
+      <button onclick="responderQuiz(true)">Sim</button>
+      <button onclick="responderQuiz(false)">Não</button>
+
+      <p id="resultadoQuiz"></p>
+    </section>
+
+    <section class="card">
+      <h2>Formulário de Consciência Digital</h2>
+
+      <form id="formulario">
+        <label>Nome:</label>
+        <input type="text" id="nome" required>
+
+        <label>Você já caiu em fake news?</label>
+        <select id="experiencia">
+          <option value="sim">Sim</option>
+          <option value="nao">Não</option>
+        </select>
+
+        <button type="submit">Enviar</button>
+      </form>
+
+      <p id="mensagem"></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>#cidadaniadigital2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
